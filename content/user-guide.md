@@ -188,7 +188,7 @@ If you have any questions, don't hesitate to contact us!
 
 ## Getting help
 
-If you need help, please contact the RVMT team. You can find a contact form [here](/contact) or reach out directly via email at urineri (at) mail.tau.ac (dot)il. We are happy to help!
+If you need help, please [contact the RVMT team](/contact). We are happy to help!
 
 ## Citing RVMT
 
